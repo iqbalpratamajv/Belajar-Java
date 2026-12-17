@@ -1,0 +1,71 @@
+# ==========================================
+# 1. Java Build & Bytecode Output
+# ==========================================
+# Folder output kompilasi (VS Code default & standard build tools)
+bin/
+build/
+target/
+out/
+
+# File bytecode & paket arsip Java hasil build
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Pengecualian: Tetap simpan library eksternal di folder lib/ jika ada
+!lib/*.jar
+
+# ==========================================
+# 2. JVM Crash & Debug Logs
+# ==========================================
+hs_err_pid*
+replay_pid*
+*.log
+
+# ==========================================
+# 3. Visual Studio Code (Pengaturan Lokal)
+# ==========================================
+# Abaikan semua pengaturan lokal VS Code secara default
+.vscode/*
+
+# Opsional: Hapus tanda '#' di bawah jika ingin membagikan config/extension proyek ke tim
+# !.vscode/settings.json
+# !.vscode/tasks.json
+# !.vscode/launch.json
+# !.vscode/extensions.json
+
+# ==========================================
+# 4. Sistem Operasi (Windows, macOS, Linux)
+# ==========================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# ==========================================
+# 5. Environment & Keamanan (Penting!)
+# ==========================================
+# Mencegah bocornya password database / API key saat nanti bikin proyek
+.env
+.env.local
+*.local
+application-local.properties
+
