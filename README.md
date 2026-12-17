@@ -4,4 +4,5 @@
 
 Materi Java yang Sudah Dipelajari
 [x] Variabel
-[] Konversi nilai java
+[x] Konversi nilai java
+[] Operator
