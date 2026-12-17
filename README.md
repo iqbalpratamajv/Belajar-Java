@@ -3,5 +3,5 @@
 • Portofolio Mini Proyek: Menampilkan implementasi nyata dari setiap teori yang dipelajari.
 
 Materi Java yang Sudah Dipelajari
-[] Variabel
-[]
+[x] Variabel
+[] Konversi nilai java
